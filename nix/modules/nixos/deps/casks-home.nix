@@ -11,14 +11,13 @@
   "steam"
   "yubico-authenticator"
   "cloudflare-warp"
-  "freecad" # 2D/3D builder
   "google-chrome"
-  "yacreader"
+  # "yacreader"
   "outerbase-studio" # A lightweight Database GUI
   "twingate" # connect to private networks
   "raspberry-pi-imager"
   "rustdesk" # remote desktop software
-  "kicad" # design boards
+  # "kicad" # design boards
   "bambu-studio" # 3D printer
   "solidcraft" # 3D
 ]
