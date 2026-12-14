@@ -31,7 +31,7 @@ def "x search" [
     let platform_url = "https://x.jrg.tools/"
     let admin_url = $"($platform_url)ops/"
     let token = x jwt
-    http get --headers [Authorization $"Bearer ($token)"] $"($admin_url)search?q=($query)" | update cells -c ["Alias"] {|i| $"($platform_url)($i)" }
+    http get --headers [Authorization $"Bearer ($token)"] $"($admin_url)search?q=($query)" | update cells {|i| $"($platform_url)($i)" } Alias
 }
 
 # List all of the short URLs.
@@ -44,7 +44,7 @@ def "x list" [
     let platform_url = "https://x.jrg.tools/"
     let admin_url = $"($platform_url)ops/"
     let token = x jwt
-    http get --headers [Authorization $"Bearer ($token)"] $"($admin_url)list?page=($page)&size=($size)" | update cells -c ["Alias"] {|i| $"($platform_url)($i)" }
+    http get --headers [Authorization $"Bearer ($token)"] $"($admin_url)list?page=($page)&size=($size)" | update cells {|i| $"($platform_url)($i)" } Alias
 }
 
 # Delete a short URL.
